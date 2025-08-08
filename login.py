@@ -29,10 +29,9 @@ class login:
         self.contenedorBotones.pack()
         Button(self.contenedorBotones, text="Ingresar", command=self.logear).grid(row=2, column=0, padx=5, pady=5)
         Button(self.contenedorBotones, text="Registro de usuarios", command=self.crearUsuarios).grid(row=3, column=0, padx=5, pady=5)
-
-        
         
         self.txtUsuario.focus()
+
     def crearUsuarios(self):
         self.ventanaLogin.destroy()
         usuarios.__init__(self)
@@ -57,8 +56,6 @@ class login:
                 self.txtUsuario.delete(0, END) 
                 self.txtContrasenia.delete(0, END)
                 self.txtUsuario.focus()
-                
-
 
 if __name__ == "__main__":
     ventana = Tk()
